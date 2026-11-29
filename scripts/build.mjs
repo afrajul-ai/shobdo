@@ -1,6 +1,7 @@
 /**
  * @file Stage 2+ build, governance-gate, provenance, attribution, font/licence copy, and external-request enforcement script.
  * Zero external dependencies. Supports --mode=test|release and --out=<dir>.
+ * Supports both individual entry files and multi-entry bundle files ({ entries: [...] }) with inline senses.
  */
 
 import fs from 'node:fs';
@@ -110,6 +111,63 @@ function recordAttribution(resolved, attributions) {
   }
 }
 
+function resolveExplicitOrFallbackRights(obj, fallbackRights) {
+  if (obj && typeof obj === 'object' && Object.hasOwn(obj, 'rights') && obj.rights !== undefined) {
+    return obj.rights;
+  }
+  return fallbackRights;
+}
+
+function validateAndRecordFieldValue(value, fallbackRights, contextLabel, auditMap, mode, classesUsed, attributions) {
+  if (Array.isArray(value)) {
+    if (value.length === 0) {
+      validateRights(fallbackRights, contextLabel, auditMap, mode);
+      classesUsed.add(fallbackRights.class);
+      recordAttribution(fallbackRights, attributions);
+    } else {
+      value.forEach((item, idx) => {
+        const resolved = resolveExplicitOrFallbackRights(item, fallbackRights);
+        validateRights(resolved, `${contextLabel}[${idx}]`, auditMap, mode);
+        classesUsed.add(resolved.class);
+        recordAttribution(resolved, attributions);
+      });
+    }
+  } else {
+    const resolved = resolveExplicitOrFallbackRights(value, fallbackRights);
+    validateRights(resolved, contextLabel, auditMap, mode);
+    classesUsed.add(resolved.class);
+    recordAttribution(resolved, attributions);
+  }
+}
+
+function loadEntryRecords(entriesDir) {
+  const entryFiles = fs.existsSync(entriesDir)
+    ? fs.readdirSync(entriesDir).filter((f) => f.endsWith('.json')).sort()
+    : [];
+
+  const records = [];
+  for (const file of entryFiles) {
+    const parsed = JSON.parse(fs.readFileSync(path.join(entriesDir, file), 'utf8'));
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+      throw new Error(`Invalid entry file root in ${file}`);
+    }
+    if (Object.hasOwn(parsed, 'entries')) {
+      if (!Array.isArray(parsed.entries)) {
+        throw new Error(`Invalid bundle "entries" field in ${file} (must be an array)`);
+      }
+      parsed.entries.forEach((item, idx) => {
+        if (!item || typeof item !== 'object' || Array.isArray(item)) {
+          throw new Error(`Invalid entry object at ${file}[${idx}]`);
+        }
+        records.push({ file: `${file}[${idx}]`, skeleton: item });
+      });
+    } else {
+      records.push({ file, skeleton: parsed });
+    }
+  }
+  return records;
+}
+
 function walkFiles(dir) {
   const results = [];
   if (!fs.existsSync(dir)) return results;
@@ -189,26 +247,71 @@ export function buildSite({ rootDir, outDir, mode, copyStatic = true }) {
   }
 
   const entriesDir = path.join(rootDir, 'data', 'entries');
-  const entryFiles = fs.existsSync(entriesDir)
-    ? fs.readdirSync(entriesDir).filter((f) => f.endsWith('.json')).sort()
-    : [];
+  const entryRecords = loadEntryRecords(entriesDir);
 
   const builtEntries = [];
   const attributions = new Map();
+  const seenEntryIds = new Set();
 
-  for (const file of entryFiles) {
-    const skeleton = JSON.parse(fs.readFileSync(path.join(entriesDir, file), 'utf8'));
+  for (const { file, skeleton } of entryRecords) {
     const entryId = skeleton.id;
+    if (!entryId || typeof entryId !== 'string') {
+      throw new Error(`Entry missing valid string id in ${file}`);
+    }
+    if (seenEntryIds.has(entryId)) {
+      throw new Error(`Duplicate entry id "${entryId}" in ${file}`);
+    }
+    seenEntryIds.add(entryId);
 
     if (mode === 'release' && skeleton.status !== 'published') {
       throw new Error(`Non-published entry "${entryId}" (status: ${skeleton.status}) forbidden in release mode`);
     }
 
     const merged = structuredClone(skeleton);
-    const entryDefaultRights = skeleton.rights_default || null;
+    const entryDefaultRights = Object.hasOwn(skeleton, 'rights_default') ? skeleton.rights_default : null;
+    if (mode === 'release' && entryDefaultRights?.class === 'fixture') {
+      throw new Error(`Fixture rights class is forbidden in release mode (${entryId}.rights_default)`);
+    }
+
     const classesUsed = new Set();
     const fieldOwners = new Map();
 
+    // Validate inline top-level fields (ipa, forms) if present in entry file
+    for (const topField of ['ipa', 'forms']) {
+      if (merged[topField] !== undefined) {
+        fieldOwners.set(topField, 'inline');
+        validateAndRecordFieldValue(
+          merged[topField],
+          entryDefaultRights,
+          `${entryId}.${topField}`,
+          auditMap,
+          mode,
+          classesUsed,
+          attributions
+        );
+      }
+    }
+
+    // Validate inline sense content fields if present in entry file
+    for (const sense of merged.senses || []) {
+      const senseDefault = resolveRightsFallback(sense, entryDefaultRights);
+      for (const fieldName of SENSE_CONTENT_FIELDS) {
+        if (sense[fieldName] === undefined) continue;
+        const fieldKey = `${sense.key}.${fieldName}`;
+        fieldOwners.set(fieldKey, 'inline');
+        validateAndRecordFieldValue(
+          sense[fieldName],
+          senseDefault,
+          `${entryId}.${fieldKey}`,
+          auditMap,
+          mode,
+          classesUsed,
+          attributions
+        );
+      }
+    }
+
+    // Merge and validate external/overlay layer files
     for (const layerName of activeLayers) {
       const layerFile = path.join(layersRoot, layerName, `${entryId}.json`);
       if (!fs.existsSync(layerFile)) continue;
@@ -224,34 +327,22 @@ export function buildSite({ rootDir, outDir, mode, copyStatic = true }) {
           }
           fieldOwners.set(topField, layerName);
           merged[topField] = layerData[topField];
-
-          const value = layerData[topField];
-          if (Array.isArray(value)) {
-            if (value.length === 0) {
-              validateRights(entryDefaultRights, `${entryId}.${topField}`, auditMap, mode);
-              classesUsed.add(entryDefaultRights.class);
-              recordAttribution(entryDefaultRights, attributions);
-            } else {
-              value.forEach((item, idx) => {
-                const resolved = (item && typeof item === 'object' ? item.rights : null) || entryDefaultRights;
-                validateRights(resolved, `${entryId}.${topField}[${idx}]`, auditMap, mode);
-                classesUsed.add(resolved.class);
-                recordAttribution(resolved, attributions);
-              });
-            }
-          } else {
-            const resolved = value?.rights || entryDefaultRights;
-            validateRights(resolved, `${entryId}.${topField}`, auditMap, mode);
-            classesUsed.add(resolved.class);
-            recordAttribution(resolved, attributions);
-          }
+          validateAndRecordFieldValue(
+            layerData[topField],
+            entryDefaultRights,
+            `${entryId}.${topField}`,
+            auditMap,
+            mode,
+            classesUsed,
+            attributions
+          );
         }
       }
 
       for (const sense of merged.senses || []) {
         const layerSense = layerData[sense.key];
         if (!layerSense) continue;
-        const senseDefault = sense.rights_default || entryDefaultRights;
+        const senseDefault = resolveRightsFallback(sense, entryDefaultRights);
 
         for (const fieldName of SENSE_CONTENT_FIELDS) {
           if (layerSense[fieldName] === undefined) continue;
@@ -263,21 +354,15 @@ export function buildSite({ rootDir, outDir, mode, copyStatic = true }) {
           }
           fieldOwners.set(fieldKey, layerName);
           sense[fieldName] = layerSense[fieldName];
-
-          const value = layerSense[fieldName];
-          if (Array.isArray(value)) {
-            value.forEach((item, idx) => {
-              const resolved = item?.rights || senseDefault;
-              validateRights(resolved, `${entryId}.${fieldKey}[${idx}]`, auditMap, mode);
-              classesUsed.add(resolved.class);
-              recordAttribution(resolved, attributions);
-            });
-          } else {
-            const resolved = value?.rights || senseDefault;
-            validateRights(resolved, `${entryId}.${fieldKey}`, auditMap, mode);
-            classesUsed.add(resolved.class);
-            recordAttribution(resolved, attributions);
-          }
+          validateAndRecordFieldValue(
+            layerSense[fieldName],
+            senseDefault,
+            `${entryId}.${fieldKey}`,
+            auditMap,
+            mode,
+            classesUsed,
+            attributions
+          );
         }
       }
     }
@@ -286,58 +371,94 @@ export function buildSite({ rootDir, outDir, mode, copyStatic = true }) {
     builtEntries.push(merged);
   }
 
-  fs.mkdirSync(path.join(outDir, 'data'), { recursive: true });
-  fs.writeFileSync(
-    path.join(outDir, 'data', 'dictionary.json'),
-    JSON.stringify({ mode, entries: builtEntries }, null, 2)
-  );
-  fs.writeFileSync(
-    path.join(outDir, 'data', 'attributions.json'),
-    JSON.stringify({ sources: [...attributions.entries()] }, null, 2)
-  );
+  // Stage output on the same filesystem as outDir, validate, then swap atomically with rollback
+  const outParent = path.dirname(outDir);
+  fs.mkdirSync(outParent, { recursive: true });
+  const stageDir = fs.mkdtempSync(path.join(outParent, '.shobdo-stage-'));
+  let backupDir = null;
 
-  if (copyStatic) {
-    for (const staticFile of ['index.html', 'manifest.json', 'sw.js']) {
-      const src = path.join(rootDir, staticFile);
-      if (fs.existsSync(src)) {
-        fs.copyFileSync(src, path.join(outDir, staticFile));
+  try {
+    fs.mkdirSync(path.join(stageDir, 'data'), { recursive: true });
+    fs.writeFileSync(
+      path.join(stageDir, 'data', 'dictionary.json'),
+      JSON.stringify({ mode, entries: builtEntries }, null, 2)
+    );
+    fs.writeFileSync(
+      path.join(stageDir, 'data', 'attributions.json'),
+      JSON.stringify({ sources: [...attributions.entries()] }, null, 2)
+    );
+
+    if (copyStatic) {
+      for (const staticFile of ['index.html', 'manifest.json', 'sw.js']) {
+        const src = path.join(rootDir, staticFile);
+        if (fs.existsSync(src)) {
+          fs.copyFileSync(src, path.join(stageDir, staticFile));
+        }
       }
-    }
-    if (mode === 'release') {
-      const outManifest = path.join(outDir, 'manifest.json');
-      if (fs.existsSync(outManifest)) {
-        const manifest = JSON.parse(fs.readFileSync(outManifest, 'utf8'));
-        manifest.name = 'SHOBDO (শব্দ)';
-        manifest.description = 'Offline English-Bengali Learner\'s Dictionary';
-        fs.writeFileSync(outManifest, JSON.stringify(manifest, null, 2));
+      if (mode === 'release') {
+        const outManifest = path.join(stageDir, 'manifest.json');
+        if (fs.existsSync(outManifest)) {
+          const manifest = JSON.parse(fs.readFileSync(outManifest, 'utf8'));
+          manifest.name = 'SHOBDO (শব্দ)';
+          manifest.description = 'Offline English-Bengali Learner\'s Dictionary';
+          fs.writeFileSync(outManifest, JSON.stringify(manifest, null, 2));
+        }
+        const outHtml = path.join(stageDir, 'index.html');
+        if (fs.existsSync(outHtml)) {
+          let html = fs.readFileSync(outHtml, 'utf8');
+          html = html
+            .replace('<title>SHOBDO (শব্দ) — Test Build</title>', '<title>SHOBDO (শব্দ)</title>')
+            .replace('<div id="test-banner" class="test-banner" role="alert">', '<div id="test-banner" class="test-banner" role="alert" hidden>');
+          fs.writeFileSync(outHtml, html);
+        }
       }
-      const outHtml = path.join(outDir, 'index.html');
-      if (fs.existsSync(outHtml)) {
-        let html = fs.readFileSync(outHtml, 'utf8');
-        html = html
-          .replace('<title>SHOBDO (শব্দ) — Test Build</title>', '<title>SHOBDO (শব্দ)</title>')
-          .replace('<div id="test-banner" class="test-banner" role="alert">', '<div id="test-banner" class="test-banner" role="alert" hidden>');
-        fs.writeFileSync(outHtml, html);
+      const srcFolder = path.join(rootDir, 'src');
+      if (fs.existsSync(srcFolder)) {
+        fs.cpSync(srcFolder, path.join(stageDir, 'src'), { recursive: true });
       }
+      const fontsFolder = path.join(rootDir, 'fonts');
+      if (fs.existsSync(fontsFolder)) {
+        fs.cpSync(fontsFolder, path.join(stageDir, 'fonts'), { recursive: true });
+      }
+      const oflSrc = path.join(rootDir, 'licenses', 'src-bn-font', 'OFL-1.1.txt');
+      if (fs.existsSync(oflSrc)) {
+        const oflDestDir = path.join(stageDir, 'licenses', 'src-bn-font');
+        fs.mkdirSync(oflDestDir, { recursive: true });
+        fs.copyFileSync(oflSrc, path.join(oflDestDir, 'OFL-1.1.txt'));
+      }
+      checkNoExternalRequests(stageDir);
     }
-    const srcFolder = path.join(rootDir, 'src');
-    if (fs.existsSync(srcFolder)) {
-      fs.cpSync(srcFolder, path.join(outDir, 'src'), { recursive: true });
+
+    if (fs.existsSync(outDir)) {
+      backupDir = path.join(outParent, `.shobdo-backup-${process.pid}-${Date.now()}`);
+      fs.renameSync(outDir, backupDir);
     }
-    const fontsFolder = path.join(rootDir, 'fonts');
-    if (fs.existsSync(fontsFolder)) {
-      fs.cpSync(fontsFolder, path.join(outDir, 'fonts'), { recursive: true });
+    try {
+      fs.renameSync(stageDir, outDir);
+    } catch (swapErr) {
+      if (backupDir && fs.existsSync(backupDir) && !fs.existsSync(outDir)) {
+        fs.renameSync(backupDir, outDir);
+      }
+      throw swapErr;
     }
-    const oflSrc = path.join(rootDir, 'licenses', 'src-bn-font', 'OFL-1.1.txt');
-    if (fs.existsSync(oflSrc)) {
-      const oflDestDir = path.join(outDir, 'licenses', 'src-bn-font');
-      fs.mkdirSync(oflDestDir, { recursive: true });
-      fs.copyFileSync(oflSrc, path.join(oflDestDir, 'OFL-1.1.txt'));
+    if (backupDir) {
+      fs.rmSync(backupDir, { recursive: true, force: true });
+      backupDir = null;
     }
-    checkNoExternalRequests(outDir);
+  } finally {
+    if (fs.existsSync(stageDir)) {
+      fs.rmSync(stageDir, { recursive: true, force: true });
+    }
   }
 
   return { entryCount: builtEntries.length, attributionCount: attributions.size };
+}
+
+function resolveRightsFallback(sense, entryDefaultRights) {
+  if (sense && typeof sense === 'object' && Object.hasOwn(sense, 'rights_default') && sense.rights_default !== undefined) {
+    return sense.rights_default;
+  }
+  return entryDefaultRights;
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
@@ -353,5 +474,5 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
 
   const result = buildSite({ rootDir, outDir, mode, copyStatic: true });
   console.log(`Build succeeded (${mode}): ${result.entryCount} entries.`);
-      }
-                                        
+          }
+  
