@@ -1,0 +1,239 @@
+{
+  "entries": [
+    {
+      "id": "ep100-001",
+      "headword": "answer",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-1",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To say or write something back when someone asks a question or calls you."
+          },
+          "translations": [
+            { "text": "উত্তর দেওয়া" }
+          ],
+          "explanation_bn": {
+            "text": "কোনো প্রশ্নের জবাব বলা বা লেখা।"
+          },
+          "examples": [
+            {
+              "en": "Please answer my question.",
+              "bn": "দয়া করে আমার প্রশ্নের উত্তর দিন।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "noun",
+          "definition_en": {
+            "text": "Something you say or write in reply to a question."
+          },
+          "translations": [
+            { "text": "উত্তর" },
+            { "text": "জবাব" }
+          ],
+          "explanation_bn": {
+            "text": "প্রশ্নের পর যে কথা বা লেখা দিয়ে জবাব দেওয়া হয়।"
+          },
+          "examples": [
+            {
+              "en": "Your answer is right.",
+              "bn": "আপনার উত্তর ঠিক।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-002",
+      "headword": "ask",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-1",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To say something to someone in order to get information or help."
+          },
+          "translations": [
+            { "text": "জিজ্ঞাসা করা" },
+            { "text": "চাওয়া" }
+          ],
+          "explanation_bn": {
+            "text": "কোনো কিছু জানার জন্য প্রশ্ন করা বা সাহায্য চাওয়া।"
+          },
+          "examples": [
+            {
+              "en": "Ask the teacher if you do not understand.",
+              "bn": "না বুঝলে শিক্ষককে জিজ্ঞাসা করুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-003",
+      "headword": "book",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-1",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A set of printed or written pages fastened together inside a cover."
+          },
+          "translations": [
+            { "text": "বই" }
+          ],
+          "explanation_bn": {
+            "text": "মলাটের ভেতরে বাঁধাই করা ছাপা বা লেখা পাতার সমষ্টি।"
+          },
+          "examples": [
+            {
+              "en": "Keep this book in your bag.",
+              "bn": "এই বইটি আপনার ব্যাগে রাখুন।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To arrange to have a seat, room, or ticket saved for you."
+          },
+          "translations": [
+            { "text": "আগে থেকে রাখা" }
+          ],
+          "explanation_bn": {
+            "text": "আগে থেকেই আসন, ঘর বা টিকিট নিজের জন্য ঠিক করে রাখা।"
+          },
+          "examples": [
+            {
+              "en": "We need to book two train tickets.",
+              "bn": "আমাদের দুটো ট্রেনের টিকিট আগে থেকে কেটে রাখতে হবে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-004",
+      "headword": "school",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-1",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A place where children and students go to learn."
+          },
+          "translations": [
+            { "text": "বিদ্যালয়" },
+            { "text": "স্কুল" }
+          ],
+          "explanation_bn": {
+            "text": "যেখানে ছাত্রছাত্রীরা পড়াশোনা করতে যায়।"
+          },
+          "examples": [
+            {
+              "en": "My school starts at ten in the morning.",
+              "bn": "আমার স্কুল সকাল দশটায় শুরু হয়।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-005",
+      "headword": "water",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-1",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "The clear liquid that falls as rain and fills rivers, lakes, and taps."
+          },
+          "translations": [
+            { "text": "জল" }
+          ],
+          "explanation_bn": {
+            "text": "বৃষ্টি হয়ে পড়া এবং নদী বা কল থেকে পাওয়া স্বচ্ছ তরল।"
+          },
+          "examples": [
+            {
+              "en": "Please drink clean water.",
+              "bn": "দয়া করে পরিষ্কার জল খান।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To pour water onto plants or soil so they grow."
+          },
+          "translations": [
+            { "text": "জল দেওয়া" }
+          ],
+          "explanation_bn": {
+            "text": "গাছ বা মাটিতে জল ঢালা।"
+          },
+          "examples": [
+            {
+              "en": "I water the garden every morning.",
+              "bn": "আমি রোজ সকালে বাগানে জল দিই।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
