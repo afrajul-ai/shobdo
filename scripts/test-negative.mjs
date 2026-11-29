@@ -1,7 +1,8 @@
 /**
- * @file Stage 2+ negative & gate tests (v0.2.1 Section 3.5 + Release Governance incl. D5 + Provenance).
+ * @file Stage 2+ negative & gate tests (v0.2.1 Section 3.5 + Release Governance incl. D5 + Provenance + Bundle Support).
  */
 
+import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -205,5 +206,217 @@ function expectFail(label, fn, expectedPattern) {
   expectFail('Nested external fetch rejected', () => checkNoExternalRequests(out), /External URL reference found/i);
 }
 
-console.log('All 10 negative & governance tests passed!');
-    
+// 11. Bundle parsing + rights precedence (field/item -> sense.rights_default -> entry.rights_default)
+{
+  const dir = makeTempProject('bundle-inheritance');
+  fs.writeFileSync(
+    path.join(dir, 'licenses', 'audit-register.json'),
+    JSON.stringify({
+      schema_version: 'LA-1',
+      sources: [
+        { source_id: 'src-tatoeba', name: 'Tatoeba', status: 'approved_with_conditions' },
+        { source_id: 'src-oewn', name: 'Open English WordNet', status: 'approved_with_conditions' }
+      ]
+    })
+  );
+  const origRights = {
+    class: 'original',
+    author_id: 'afrajul-ai',
+    authoring_method: 'independent',
+    origin: 'human',
+    contributor_permission: true
+  };
+  fs.writeFileSync(
+    path.join(dir, 'data', 'entries', 'bundle.json'),
+    JSON.stringify({
+      entries: [
+        {
+          id: 'b1',
+          headword: 'answer',
+          status: 'draft',
+          rights_default: origRights,
+          senses: [
+            {
+              key: 's1',
+              pos: 'verb',
+              definition_en: { text: 'To reply to a question.' },
+              examples: [
+                {
+                  en: 'Please answer me.',
+                  bn: 'দয়া করে আমাকে উত্তর দিন।',
+                  rights: {
+                    class: 'tatoeba',
+                    source_id: 'src-tatoeba',
+                    audit_ref: 'LA-1',
+                    licence_id: 'CC-BY-2.0-FR',
+                    attribution_text: 'Tatoeba contributor'
+                  }
+                }
+              ]
+            },
+            {
+              key: 's2',
+              pos: 'noun',
+              rights_default: {
+                class: 'oewn',
+                source_id: 'src-oewn',
+                audit_ref: 'LA-1',
+                licence_id: 'CC-BY-4.0',
+                attribution_text: 'OEWN 2025'
+              },
+              definition_en: { text: 'A spoken or written reply.' },
+              translations: [{ text: 'উত্তর', rights: origRights }]
+            }
+          ]
+        }
+      ]
+    })
+  );
+  const outDir = path.join(dir, '_out');
+  const res = buildSite({ rootDir: dir, outDir, mode: 'test', copyStatic: false });
+  assert.equal(res.entryCount, 1);
+  assert.equal(res.attributionCount, 2);
+  const built = JSON.parse(fs.readFileSync(path.join(outDir, 'data', 'dictionary.json'), 'utf8'));
+  assert.deepEqual(built.entries[0].entry_rights_summary.classes, ['oewn', 'original', 'tatoeba']);
+  console.log('PASS: Bundle parsing & rights precedence (field/item -> sense -> entry)');
+}
+
+// 12. Explicitly invalid/null field rights cannot silently inherit default
+{
+  const dir = makeTempProject('explicit-invalid-rights');
+  const origRights = {
+    class: 'original',
+    author_id: 'afrajul-ai',
+    authoring_method: 'independent',
+    origin: 'human',
+    contributor_permission: true
+  };
+  fs.writeFileSync(
+    path.join(dir, 'data', 'entries', 'null-rights.json'),
+    JSON.stringify({
+      id: 'nr1',
+      headword: 'test',
+      status: 'draft',
+      rights_default: origRights,
+      senses: [{ key: 's1', pos: 'noun', definition_en: { text: 'Test.', rights: null } }]
+    })
+  );
+  expectFail('Explicit null field rights rejected', () => buildSite({ rootDir: dir, outDir: path.join(dir, '_out'), mode: 'test', copyStatic: false }), /Missing rights/i);
+
+  fs.writeFileSync(
+    path.join(dir, 'data', 'entries', 'null-rights.json'),
+    JSON.stringify({
+      id: 'nr1',
+      headword: 'test',
+      status: 'draft',
+      rights_default: origRights,
+      senses: [{ key: 's1', pos: 'noun', definition_en: { text: 'Test.', rights: { class: 'bogus' } } }]
+    })
+  );
+  expectFail('Explicit bogus field rights rejected', () => buildSite({ rootDir: dir, outDir: path.join(dir, '_out'), mode: 'test', copyStatic: false }), /Invalid rights class/i);
+}
+
+// 13. Duplicate entry ID across bundle/files rejected
+{
+  const dir = makeTempProject('duplicate-id');
+  const origRights = {
+    class: 'original',
+    author_id: 'afrajul-ai',
+    authoring_method: 'independent',
+    origin: 'human',
+    contributor_permission: true
+  };
+  fs.writeFileSync(
+    path.join(dir, 'data', 'entries', 'bundle.json'),
+    JSON.stringify({
+      entries: [
+        { id: 'dup-1', headword: 'one', status: 'draft', rights_default: origRights, senses: [{ key: 's1', pos: 'noun' }] },
+        { id: 'dup-1', headword: 'two', status: 'draft', rights_default: origRights, senses: [{ key: 's1', pos: 'noun' }] }
+      ]
+    })
+  );
+  expectFail('Duplicate entry id rejected', () => buildSite({ rootDir: dir, outDir: path.join(dir, '_out'), mode: 'test', copyStatic: false }), /Duplicate entry id/i);
+}
+
+// 14. Inline vs layer field conflict rejected
+{
+  const dir = makeTempProject('inline-layer-conflict');
+  const origRights = {
+    class: 'original',
+    author_id: 'afrajul-ai',
+    authoring_method: 'independent',
+    origin: 'human',
+    contributor_permission: true
+  };
+  fs.writeFileSync(
+    path.join(dir, 'data', 'entries', 'c1.json'),
+    JSON.stringify({
+      id: 'c1',
+      headword: 'book',
+      status: 'draft',
+      rights_default: origRights,
+      senses: [{ key: 's1', pos: 'noun', definition_en: { text: 'Inline definition.' } }]
+    })
+  );
+  fs.writeFileSync(
+    path.join(dir, 'data', 'layers', 'original', 'c1.json'),
+    JSON.stringify({
+      s1: { definition_en: { text: 'Layer definition.', rights: origRights } }
+    })
+  );
+  expectFail('Inline vs layer conflict rejected', () => buildSite({ rootDir: dir, outDir: path.join(dir, '_out'), mode: 'test', copyStatic: false }), /Field conflict/i);
+}
+
+// 15. Inline fixture rights_default blocked in release mode even if status is published
+{
+  const dir = makeTempProject('inline-fixture-release', {
+    D1_data_source_approved: true,
+    D5_style_guide_approved: true,
+    D7_reviewers_registered: true,
+    D10_licences_approved: true,
+    release_enabled: true
+  });
+  fs.writeFileSync(path.join(dir, 'LICENSE'), 'MIT');
+  fs.writeFileSync(
+    path.join(dir, 'data', 'entries', 'bundle.json'),
+    JSON.stringify({
+      entries: [
+        {
+          id: 'f1',
+          headword: 'test',
+          status: 'published',
+          rights_default: { class: 'fixture' },
+          senses: [{ key: 's1', pos: 'noun', definition_en: { text: 'Sample.' } }]
+        }
+      ]
+    })
+  );
+  expectFail('Inline fixture blocked in release mode', () => buildSite({ rootDir: dir, outDir: path.join(dir, '_out'), mode: 'release', copyStatic: false }), /forbidden in release mode/i);
+}
+
+// 16. Malformed JSON, invalid bundle, and failed validation preserve existing outDir atomically
+{
+  const dir = makeTempProject('atomic-output');
+  const outDir = path.join(dir, '_out');
+  fs.mkdirSync(path.join(outDir, 'data'), { recursive: true });
+  fs.writeFileSync(path.join(outDir, 'data', 'dictionary.json'), '{"sentinel":true}');
+
+  fs.writeFileSync(path.join(dir, 'data', 'entries', 'bad.json'), '{not valid json');
+  expectFail('Malformed JSON preserves outDir', () => buildSite({ rootDir: dir, outDir, mode: 'test', copyStatic: false }), /JSON|Unexpected/i);
+  assert.equal(fs.readFileSync(path.join(outDir, 'data', 'dictionary.json'), 'utf8'), '{"sentinel":true}');
+
+  fs.writeFileSync(path.join(dir, 'data', 'entries', 'bad.json'), JSON.stringify({ entries: 'not-an-array' }));
+  expectFail('Invalid bundle shape preserves outDir', () => buildSite({ rootDir: dir, outDir, mode: 'test', copyStatic: false }), /must be an array/i);
+  assert.equal(fs.readFileSync(path.join(outDir, 'data', 'dictionary.json'), 'utf8'), '{"sentinel":true}');
+
+  fs.writeFileSync(
+    path.join(dir, 'data', 'entries', 'bad.json'),
+    JSON.stringify({ id: 'bad1', headword: 'bad', status: 'draft', senses: [{ key: 's1', pos: 'noun', definition_en: { text: 'No rights.' } }] })
+  );
+  expectFail('Missing rights preserves outDir', () => buildSite({ rootDir: dir, outDir, mode: 'test', copyStatic: false }), /Missing rights/i);
+  assert.equal(fs.readFileSync(path.join(outDir, 'data', 'dictionary.json'), 'utf8'), '{"sentinel":true}');
+  console.log('PASS: Existing output directory untouched across malformed JSON, invalid bundle, and failed validation');
+}
+
+console.log('All 16 negative, governance, and bundle tests passed!');
+             
