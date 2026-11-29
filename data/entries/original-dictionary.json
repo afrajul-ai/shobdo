@@ -21,7 +21,9 @@
             "text": "To say or write something back when someone asks a question or calls you."
           },
           "translations": [
-            { "text": "উত্তর দেওয়া" }
+            {
+              "text": "উত্তর দেওয়া"
+            }
           ],
           "explanation_bn": {
             "text": "কোনো প্রশ্নের জবাব বলা বা লেখা।"
@@ -40,8 +42,12 @@
             "text": "Something you say or write in reply to a question."
           },
           "translations": [
-            { "text": "উত্তর" },
-            { "text": "জবাব" }
+            {
+              "text": "উত্তর"
+            },
+            {
+              "text": "জবাব"
+            }
           ],
           "explanation_bn": {
             "text": "প্রশ্নের পর যে কথা বা লেখা দিয়ে জবাব দেওয়া হয়।"
@@ -76,8 +82,12 @@
             "text": "To say something to someone in order to get information or help."
           },
           "translations": [
-            { "text": "জিজ্ঞাসা করা" },
-            { "text": "চাওয়া" }
+            {
+              "text": "জিজ্ঞাসা করা"
+            },
+            {
+              "text": "চাওয়া"
+            }
           ],
           "explanation_bn": {
             "text": "কোনো কিছু জানার জন্য প্রশ্ন করা বা সাহায্য চাওয়া।"
@@ -112,7 +122,9 @@
             "text": "A set of printed or written pages fastened together inside a cover."
           },
           "translations": [
-            { "text": "বই" }
+            {
+              "text": "বই"
+            }
           ],
           "explanation_bn": {
             "text": "মলাটের ভেতরে বাঁধাই করা ছাপা বা লেখা পাতার সমষ্টি।"
@@ -131,7 +143,9 @@
             "text": "To arrange to have a seat, room, or ticket saved for you."
           },
           "translations": [
-            { "text": "আগে থেকে রাখা" }
+            {
+              "text": "আগে থেকে রাখা"
+            }
           ],
           "explanation_bn": {
             "text": "আগে থেকেই আসন, ঘর বা টিকিট নিজের জন্য ঠিক করে রাখা।"
@@ -166,8 +180,12 @@
             "text": "A place where children and students go to learn."
           },
           "translations": [
-            { "text": "বিদ্যালয়" },
-            { "text": "স্কুল" }
+            {
+              "text": "বিদ্যালয়"
+            },
+            {
+              "text": "স্কুল"
+            }
           ],
           "explanation_bn": {
             "text": "যেখানে ছাত্রছাত্রীরা পড়াশোনা করতে যায়।"
@@ -202,7 +220,9 @@
             "text": "The clear liquid that falls as rain and fills rivers, lakes, and taps."
           },
           "translations": [
-            { "text": "জল" }
+            {
+              "text": "জল"
+            }
           ],
           "explanation_bn": {
             "text": "বৃষ্টি হয়ে পড়া এবং নদী বা কল থেকে পাওয়া স্বচ্ছ তরল।"
@@ -221,7 +241,9 @@
             "text": "To pour water onto plants or soil so they grow."
           },
           "translations": [
-            { "text": "জল দেওয়া" }
+            {
+              "text": "জল দেওয়া"
+            }
           ],
           "explanation_bn": {
             "text": "গাছ বা মাটিতে জল ঢালা।"
@@ -256,8 +278,12 @@
             "text": "To take someone or something with you when you come to a place."
           },
           "translations": [
-            { "text": "আনা" },
-            { "text": "নিয়ে আসা" }
+            {
+              "text": "আনা"
+            },
+            {
+              "text": "নিয়ে আসা"
+            }
           ],
           "explanation_bn": {
             "text": "কোনো জায়গায় আসার সময় সঙ্গে করে কিছু বা কাউকে নিয়ে আসা।"
@@ -292,8 +318,12 @@
             "text": "To make something such as a house, bridge, or wall by putting parts together."
           },
           "translations": [
-            { "text": "তৈরি করা" },
-            { "text": "গড়া" }
+            {
+              "text": "তৈরি করা"
+            },
+            {
+              "text": "গড়া"
+            }
           ],
           "explanation_bn": {
             "text": "বিভিন্ন অংশ জুড়ে বাড়ি, সেতু বা কোনো কাঠামো তৈরি করা।"
@@ -328,7 +358,9 @@
             "text": "To get something by paying money for it."
           },
           "translations": [
-            { "text": "কেনা" }
+            {
+              "text": "কেনা"
+            }
           ],
           "explanation_bn": {
             "text": "টাকা দিয়ে কোনো জিনিস নেওয়া।"
@@ -363,8 +395,12 @@
             "text": "To hold something in your hands or on your back and move it from one place to another."
           },
           "translations": [
-            { "text": "বয়ে নিয়ে যাওয়া" },
-            { "text": "বহন করা" }
+            {
+              "text": "বয়ে নিয়ে যাওয়া"
+            },
+            {
+              "text": "বহন করা"
+            }
           ],
           "explanation_bn": {
             "text": "হাতে বা কাঁধে ধরে কোনো জিনিস এক জায়গা থেকে অন্য জায়গায় নিয়ে যাওয়া।"
@@ -399,8 +435,12 @@
             "text": "To make something different, or to become different."
           },
           "translations": [
-            { "text": "বদলানো" },
-            { "text": "পরিবর্তন করা" }
+            {
+              "text": "বদলানো"
+            },
+            {
+              "text": "পরিবর্তন করা"
+            }
           ],
           "explanation_bn": {
             "text": "কোনো কিছু আগের থেকে আলাদা করা বা আলাদা হয়ে যাওয়া।"
@@ -419,8 +459,12 @@
             "text": "The act or result of becoming different."
           },
           "translations": [
-            { "text": "বদল" },
-            { "text": "পরিবর্তন" }
+            {
+              "text": "বদল"
+            },
+            {
+              "text": "পরিবর্তন"
+            }
           ],
           "explanation_bn": {
             "text": "আগের অবস্থার চেয়ে নতুন বা অন্য রকম হয়ে ওঠা।"
@@ -455,8 +499,12 @@
             "text": "To decide which person or thing you want from two or more options."
           },
           "translations": [
-            { "text": "বেছে নেওয়া" },
-            { "text": "পছন্দ করা" }
+            {
+              "text": "বেছে নেওয়া"
+            },
+            {
+              "text": "পছন্দ করা"
+            }
           ],
           "explanation_bn": {
             "text": "একাধিক বিকল্পের মধ্য থেকে নিজের পছন্দেরটি ঠিক করা।"
@@ -491,7 +539,9 @@
             "text": "To remove dirt, dust, or stains from something."
           },
           "translations": [
-            { "text": "পরিষ্কার করা" }
+            {
+              "text": "পরিষ্কার করা"
+            }
           ],
           "explanation_bn": {
             "text": "কোনো জায়গা বা জিনিস থেকে ধুলো বা ময়লা সরিয়ে ফেলা।"
@@ -510,7 +560,9 @@
             "text": "Free from dirt, dust, or marks."
           },
           "translations": [
-            { "text": "পরিষ্কার" }
+            {
+              "text": "পরিষ্কার"
+            }
           ],
           "explanation_bn": {
             "text": "যাতে ধুলো, ময়লা বা দাগ নেই।"
@@ -545,7 +597,9 @@
             "text": "To shut a door, window, book, or shop so it is no longer open."
           },
           "translations": [
-            { "text": "বন্ধ করা" }
+            {
+              "text": "বন্ধ করা"
+            }
           ],
           "explanation_bn": {
             "text": "দরজা, জানলা, বই বা দোকান আটকে দেওয়া।"
@@ -564,8 +618,12 @@
             "text": "Near in distance, time, or relationship."
           },
           "translations": [
-            { "text": "কাছের" },
-            { "text": "ঘনিষ্ঠ" }
+            {
+              "text": "কাছের"
+            },
+            {
+              "text": "ঘনিষ্ঠ"
+            }
           ],
           "explanation_bn": {
             "text": "দূরত্ব বা সম্পর্কের দিক থেকে খুব নিকটে থাকা।"
@@ -600,7 +658,9 @@
             "text": "To prepare food for eating by heating it."
           },
           "translations": [
-            { "text": "রান্না করা" }
+            {
+              "text": "রান্না করা"
+            }
           ],
           "explanation_bn": {
             "text": "আগুনে বা তাপে খাবার তৈরি করা।"
@@ -619,8 +679,12 @@
             "text": "A person whose job or role is to prepare food."
           },
           "translations": [
-            { "text": "রাঁধুনি" },
-            { "text": "পাচক" }
+            {
+              "text": "রাঁধুনি"
+            },
+            {
+              "text": "পাচক"
+            }
           ],
           "explanation_bn": {
             "text": "যিনি খাবার রান্না করেন।"
@@ -655,8 +719,12 @@
             "text": "To make an idea or situation clear to someone by describing it in detail."
           },
           "translations": [
-            { "text": "বোঝানো" },
-            { "text": "ব্যাখ্যা করা" }
+            {
+              "text": "বোঝানো"
+            },
+            {
+              "text": "ব্যাখ্যা করা"
+            }
           ],
           "explanation_bn": {
             "text": "কারও কাছে কোনো বিষয় সহজভাবে পরিষ্কার করে বলা।"
@@ -691,8 +759,12 @@
             "text": "A container made of cloth, leather, paper, or plastic used to carry things."
           },
           "translations": [
-            { "text": "ব্যাগ" },
-            { "text": "থলে" }
+            {
+              "text": "ব্যাগ"
+            },
+            {
+              "text": "থলে"
+            }
           ],
           "explanation_bn": {
             "text": "জিনিসপত্র বয়ে নিয়ে যাওয়ার জন্য কাপড়, চামড়া বা কাগজের তৈরি পাত্র।"
@@ -727,8 +799,12 @@
             "text": "A common food made from flour and water mixed together and baked."
           },
           "translations": [
-            { "text": "পাউরুটি" },
-            { "text": "রুটি" }
+            {
+              "text": "পাউরুটি"
+            },
+            {
+              "text": "রুটি"
+            }
           ],
           "explanation_bn": {
             "text": "ময়দা বা আটা ও জল মেখে সেঁকে তৈরি করা সাধারণ খাবার।"
@@ -763,8 +839,12 @@
             "text": "A young boy or girl who is not yet an adult."
           },
           "translations": [
-            { "text": "শিশু" },
-            { "text": "বাচ্চা" }
+            {
+              "text": "শিশু"
+            },
+            {
+              "text": "বাচ্চা"
+            }
           ],
           "explanation_bn": {
             "text": "অপ্রাপ্তবয়স্ক ছোট ছেলে বা মেয়ে।"
@@ -799,8 +879,12 @@
             "text": "A group of students who are taught together, or a single lesson period."
           },
           "translations": [
-            { "text": "শ্রেণি" },
-            { "text": "ক্লাস" }
+            {
+              "text": "শ্রেণি"
+            },
+            {
+              "text": "ক্লাস"
+            }
           ],
           "explanation_bn": {
             "text": "যে ছাত্রছাত্রীরা একসঙ্গে পড়াশোনা করে, অথবা পাঠদানের একটি নির্দিষ্ট সময়।"
@@ -835,7 +919,9 @@
             "text": "A period of 24 hours from one midnight to the next, or the time when it is light outside."
           },
           "translations": [
-            { "text": "দিন" }
+            {
+              "text": "দিন"
+            }
           ],
           "explanation_bn": {
             "text": "২৪ ঘণ্টার একটি পূর্ণ সময়কাল, অথবা সূর্যের আলো থাকার সময়।"
@@ -844,6 +930,3287 @@
             {
               "en": "It is a bright and warm day.",
               "bn": "আজ বেশ উজ্জ্বল ও উষ্ণ দিন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-021",
+      "headword": "find",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To discover or see something you were looking for or did not expect."
+          },
+          "translations": [
+            {
+              "text": "খুঁজে পাওয়া"
+            },
+            {
+              "text": "পাওয়া"
+            }
+          ],
+          "explanation_bn": {
+            "text": "খোঁজাখুঁজির পর বা হঠাৎ কোনো কিছু দেখতে পাওয়া।"
+          },
+          "examples": [
+            {
+              "en": "Did you find your key?",
+              "bn": "আপনি কি আপনার চাবিটা খুঁজে পেয়েছেন?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-022",
+      "headword": "finish",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To bring something to an end or complete doing something."
+          },
+          "translations": [
+            {
+              "text": "শেষ করা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো কাজ বা বিষয় সম্পূর্ণভাবে সমাপ্ত করা।"
+          },
+          "examples": [
+            {
+              "en": "Please finish your homework before dinner.",
+              "bn": "অনুগ্রহ করে রাতের খাবারের আগে আপনার বাড়ির কাজ শেষ করুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-023",
+      "headword": "follow",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To go or come behind someone, or to act according to a rule."
+          },
+          "translations": [
+            {
+              "text": "অনুসরণ করা"
+            },
+            {
+              "text": "মেনে চলা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কারও পেছন পেছন যাওয়া বা কোনো নিয়ম মেনে চলা।"
+          },
+          "examples": [
+            {
+              "en": "Follow the road until you reach the school.",
+              "bn": "স্কুলে পৌঁছানো পর্যন্ত এই রাস্তা ধরে এগিয়ে যান।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-024",
+      "headword": "forget",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To be unable to remember a fact, name, or thing to do."
+          },
+          "translations": [
+            {
+              "text": "ভুলে যাওয়া"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো কথা, নাম বা করণীয় কাজ মনে রাখতে না পারা।"
+          },
+          "examples": [
+            {
+              "en": "Do not forget to bring your pen.",
+              "bn": "আপনার কলম আনতে ভুলবেন না যেন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-025",
+      "headword": "help",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To make it easier or possible for someone to do something."
+          },
+          "translations": [
+            {
+              "text": "সাহায্য করা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কারও কাজ সহজ করতে পাশে দাঁড়ানো বা সহায়তা করা।"
+          },
+          "examples": [
+            {
+              "en": "Can you help me carry this bag?",
+              "bn": "আপনি কি এই ব্যাগটা বইতে আমাকে একটু সাহায্য করবেন?"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "noun",
+          "definition_en": {
+            "text": "The act of making something easier for someone, or support given."
+          },
+          "translations": [
+            {
+              "text": "সাহায্য"
+            },
+            {
+              "text": "সহায়তা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "অন্যের সুবিধার জন্য করা সহায়তা।"
+          },
+          "examples": [
+            {
+              "en": "Thank you for your kind help.",
+              "bn": "আপনার সদয় সাহায্যের জন্য ধন্যবাদ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-026",
+      "headword": "keep",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To continue to have something, or to put it in a safe place."
+          },
+          "translations": [
+            {
+              "text": "রাখা"
+            },
+            {
+              "text": "রেখে দেওয়া"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো জিনিস নিজের কাছে বা নির্দিষ্ট জায়গায় সযত্নে রেখে দেওয়া।"
+          },
+          "examples": [
+            {
+              "en": "Keep your money in a safe place.",
+              "bn": "আপনার টাকা নিরাপদ জায়গায় রাখুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-027",
+      "headword": "learn",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To gain knowledge or a new skill by studying or practising."
+          },
+          "translations": [
+            {
+              "text": "শেখা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "পড়াশোনা বা অভ্যাসের মাধ্যমে নতুন কোনো বিষয় জানা বা দক্ষতা অর্জন করা।"
+          },
+          "examples": [
+            {
+              "en": "Children learn new words quickly.",
+              "bn": "শিশুরা দ্রুত নতুন শব্দ শেখে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-028",
+      "headword": "listen",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To pay attention to someone speaking or to a sound."
+          },
+          "translations": [
+            {
+              "text": "শোনা"
+            },
+            {
+              "text": "মন দিয়ে শোনা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কথা বা শব্দ বোঝার জন্য মনোযোগ দিয়ে শোনা।"
+          },
+          "examples": [
+            {
+              "en": "Listen carefully to the teacher.",
+              "bn": "মন দিয়ে শিক্ষকের কথা শুনুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-029",
+      "headword": "open",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To move a door, window, or cover so people or things can pass through."
+          },
+          "translations": [
+            {
+              "text": "খোলা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "দরজা, জানলা বা ঢাকনা সরিয়ে ভেতরের পথ খুলে দেওয়া।"
+          },
+          "examples": [
+            {
+              "en": "Please open the window for fresh air.",
+              "bn": "তাজা বাতাসের জন্য দয়া করে জানলাটা খুলুন।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Not closed or locked, so people can enter or use it."
+          },
+          "translations": [
+            {
+              "text": "খোলা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যা বন্ধ বা তালা দেওয়া নেই।"
+          },
+          "examples": [
+            {
+              "en": "The market is open from eight in the morning.",
+              "bn": "বাজার সকাল আটটা থেকে খোলা থাকে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-030",
+      "headword": "practise",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To do an activity regularly so that you become better at it."
+          },
+          "translations": [
+            {
+              "text": "অভ্যাস করা"
+            },
+            {
+              "text": "চর্চা করা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো দক্ষতা বাড়ানোর জন্য নিয়মিত একই কাজের অনুশীলন করা।"
+          },
+          "examples": [
+            {
+              "en": "Practise writing Bengali every morning.",
+              "bn": "রোজ সকালে বাংলা লেখার অভ্যাস করুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-031",
+      "headword": "read",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To look at written or printed words and understand their meaning."
+          },
+          "translations": [
+            {
+              "text": "পড়া"
+            }
+          ],
+          "explanation_bn": {
+            "text": "লেখা বা ছাপা অক্ষর দেখে তার অর্থ বোঝা।"
+          },
+          "examples": [
+            {
+              "en": "I read the newspaper every morning.",
+              "bn": "আমি রোজ সকালে খবরের কাগজ পড়ি।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-032",
+      "headword": "remember",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To keep a fact or event in your mind and bring it back when needed."
+          },
+          "translations": [
+            {
+              "text": "মনে রাখা"
+            },
+            {
+              "text": "মনে করা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "আগের কোনো কথা বা ঘটনা মনের মধ্যে ধরে রাখা।"
+          },
+          "examples": [
+            {
+              "en": "Remember to drink enough water.",
+              "bn": "পর্যাপ্ত জল খেতে মনে রাখবেন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-033",
+      "headword": "share",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To divide something with others or let someone else use it too."
+          },
+          "translations": [
+            {
+              "text": "ভাগ করে নেওয়া"
+            }
+          ],
+          "explanation_bn": {
+            "text": "নিজের জিনিস বা খাবার অন্যদের সঙ্গে ভাগ করে ব্যবহার করা।"
+          },
+          "examples": [
+            {
+              "en": "Share your food with your friends.",
+              "bn": "আপনার খাবার বন্ধুদের সঙ্গে ভাগ করে নিন।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A part of something that has been divided among people."
+          },
+          "translations": [
+            {
+              "text": "ভাগ"
+            },
+            {
+              "text": "অংশ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "মোট জিনিসের মধ্যে একজনের প্রাপ্য অংশ।"
+          },
+          "examples": [
+            {
+              "en": "Everyone got an equal share.",
+              "bn": "প্রত্যেকে সমান ভাগ পেয়েছে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-034",
+      "headword": "teach",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To help someone learn a subject or skill by explaining and showing."
+          },
+          "translations": [
+            {
+              "text": "শেখানো"
+            },
+            {
+              "text": "পড়ানো"
+            }
+          ],
+          "explanation_bn": {
+            "text": "বুঝিয়ে বা দেখিয়ে অন্যকে কোনো বিষয় বা কাজ শেখানো।"
+          },
+          "examples": [
+            {
+              "en": "She will teach us English grammar today.",
+              "bn": "উনি আজ আমাদের ইংরেজি ব্যাকরণ শেখাবেন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-035",
+      "headword": "wait",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To stay in one place until someone arrives or something happens."
+          },
+          "translations": [
+            {
+              "text": "অপেক্ষা করা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কেউ আসা বা কোনো ঘটনা ঘটা পর্যন্ত কোনো জায়গায় থেমে থাকা।"
+          },
+          "examples": [
+            {
+              "en": "Please wait here for five minutes.",
+              "bn": "দয়া করে এখানে পাঁচ মিনিট অপেক্ষা করুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-036",
+      "headword": "write",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To form letters, words, or numbers on paper or a screen."
+          },
+          "translations": [
+            {
+              "text": "লেখা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কাগজে বা পর্দায় কলম বা কিবোর্ড দিয়ে অক্ষর বা শব্দ তৈরি করা।"
+          },
+          "examples": [
+            {
+              "en": "Write your name clearly on the paper.",
+              "bn": "কাগজের ওপর আপনার নাম পরিষ্কার করে লিখুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-037",
+      "headword": "advice",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "An opinion or suggestion someone gives you about what to do."
+          },
+          "translations": [
+            {
+              "text": "উপদেশ"
+            },
+            {
+              "text": "পরামর্শ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কী করা উচিত সে বিষয়ে কারও দেওয়া সুচিন্তিত মতামত।"
+          },
+          "examples": [
+            {
+              "en": "Follow your doctor's advice.",
+              "bn": "আপনার ডাক্তারের পরামর্শ মেনে চলুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-038",
+      "headword": "bridge",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A structure built over a river, road, or railway so people can cross."
+          },
+          "translations": [
+            {
+              "text": "সেতু"
+            },
+            {
+              "text": "পুল"
+            }
+          ],
+          "explanation_bn": {
+            "text": "নদী, রাস্তা বা রেললাইনের ওপর দিয়ে পারাপারের জন্য তৈরি কাঠামো।"
+          },
+          "examples": [
+            {
+              "en": "The bus crossed the bridge over the river.",
+              "bn": "বাসটি নদীর ওপরের সেতু পার হলো।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-039",
+      "headword": "bus",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A large road vehicle that carries many passengers along a route."
+          },
+          "translations": [
+            {
+              "text": "বাস"
+            }
+          ],
+          "explanation_bn": {
+            "text": "নির্দিষ্ট পথে অনেক যাত্রী নিয়ে চলা বড় গাড়ি।"
+          },
+          "examples": [
+            {
+              "en": "We take the morning bus to school.",
+              "bn": "আমরা সকালের বাসে করে স্কুলে যাই।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-040",
+      "headword": "clock",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "An instrument that shows the time of day."
+          },
+          "translations": [
+            {
+              "text": "ঘড়ি"
+            },
+            {
+              "text": "দেয়ালঘড়ি"
+            }
+          ],
+          "explanation_bn": {
+            "text": "দিনের সময় দেখানোর যন্ত্র।"
+          },
+          "examples": [
+            {
+              "en": "Look at the clock on the wall.",
+              "bn": "দেয়ালের ঘড়িটার দিকে দেখুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-041",
+      "headword": "cloud",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A white or grey mass of tiny water drops floating high in the sky."
+          },
+          "translations": [
+            {
+              "text": "মেঘ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "আকাশে ভেসে থাকা জলীয় বাষ্প ও জলকণার সাদা বা ধূসর স্তূপ।"
+          },
+          "examples": [
+            {
+              "en": "Dark clouds mean it may rain soon.",
+              "bn": "কালো মেঘ দেখে মনে হচ্ছে শিগগিরই বৃষ্টি নামবে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-042",
+      "headword": "cup",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A small round container with a handle used for drinking tea or water."
+          },
+          "translations": [
+            {
+              "text": "কাপ"
+            },
+            {
+              "text": "পেয়ালা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "চা বা জল খাওয়ার জন্য হাতলযুক্ত ছোট পাত্র।"
+          },
+          "examples": [
+            {
+              "en": "Would you like a cup of warm tea?",
+              "bn": "আপনি কি এক কাপ গরম চা খাবেন?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-043",
+      "headword": "doctor",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A trained person who treats sick or injured people."
+          },
+          "translations": [
+            {
+              "text": "ডাক্তার"
+            },
+            {
+              "text": "চিকিৎসক"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যিনি অসুস্থ বা আহত মানুষের চিকিৎসা করেন।"
+          },
+          "examples": [
+            {
+              "en": "Visit a doctor if the fever continues.",
+              "bn": "জ্বর না কমলে ডাক্তারের কাছে যান।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-044",
+      "headword": "door",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A movable panel used to close or open the entrance to a room or building."
+          },
+          "translations": [
+            {
+              "text": "দরজা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "ঘর বা বাড়ির প্রবেশপথ খোলা ও বন্ধ করার পাল্লা।"
+          },
+          "examples": [
+            {
+              "en": "Please close the door softly.",
+              "bn": "দয়া করে দরজাটা আস্তে বন্ধ করুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-045",
+      "headword": "exam",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A formal test of what a student knows or can do."
+          },
+          "translations": [
+            {
+              "text": "পরীক্ষা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "শিক্ষার্থীর জ্ঞান বা দক্ষতা যাচাইয়ের আনুষ্ঠানিক মূল্যায়ন।"
+          },
+          "examples": [
+            {
+              "en": "Prepare well for your final exam.",
+              "bn": "আপনার বার্ষিক পরীক্ষার জন্য ভালো করে প্রস্তুতি নিন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-046",
+      "headword": "family",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A group of people related by blood or marriage, such as parents and children."
+          },
+          "translations": [
+            {
+              "text": "পরিবার"
+            }
+          ],
+          "explanation_bn": {
+            "text": "মা-বাবা, সন্তান ও নিকটাত্মীয়দের নিয়ে গঠিত সংসার।"
+          },
+          "examples": [
+            {
+              "en": "My whole family lives in West Bengal.",
+              "bn": "আমার পুরো পরিবার পশ্চিমবঙ্গে থাকে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-047",
+      "headword": "food",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "Things that people or animals eat to stay alive and healthy."
+          },
+          "translations": [
+            {
+              "text": "খাবার"
+            },
+            {
+              "text": "খাদ্য"
+            }
+          ],
+          "explanation_bn": {
+            "text": "বেঁচে থাকা ও সুস্থ থাকার জন্য মানুষ বা প্রাণী যা খায়।"
+          },
+          "examples": [
+            {
+              "en": "Fresh food is good for health.",
+              "bn": "টাটকা খাবার স্বাস্থ্যের জন্য ভালো।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-048",
+      "headword": "friend",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A person you know well, trust, and like spending time with."
+          },
+          "translations": [
+            {
+              "text": "বন্ধু"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যাঁকে আপনি ভালোভাবে চেনেন, বিশ্বাস করেন এবং ভালোবাসেন।"
+          },
+          "examples": [
+            {
+              "en": "She is my oldest school friend.",
+              "bn": "উনি আমার স্কুলের সবচেয়ে পুরোনো বন্ধু।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-049",
+      "headword": "garden",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A piece of land near a house where flowers, fruit, or vegetables grow."
+          },
+          "translations": [
+            {
+              "text": "বাগান"
+            }
+          ],
+          "explanation_bn": {
+            "text": "বাড়ির পাশে ফুল, ফল বা শাকসবজি চাষের জায়গা।"
+          },
+          "examples": [
+            {
+              "en": "We grow marigolds in our garden.",
+              "bn": "আমরা আমাদের বাগানে গাঁদা ফুল ফোটাই।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-050",
+      "headword": "home",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "The house or place where you live with your family."
+          },
+          "translations": [
+            {
+              "text": "বাড়ি"
+            },
+            {
+              "text": "ঘর"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যেখানে আপনি আপনার পরিবারের সঙ্গে বসবাস করেন।"
+          },
+          "examples": [
+            {
+              "en": "We reached home before dark.",
+              "bn": "সন্ধ্যা নামার আগেই আমরা বাড়ি পৌঁছে গেলাম।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-051",
+      "headword": "hospital",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A place where doctors and nurses care for sick or injured people."
+          },
+          "translations": [
+            {
+              "text": "হাসপাতাল"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যেখানে চিকিৎসক ও নার্সরা অসুস্থ মানুষের চিকিৎসা করেন।"
+          },
+          "examples": [
+            {
+              "en": "The hospital is near the main road.",
+              "bn": "হাসপাতালটি বড় রাস্তার কাছেই অবস্থিত।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-052",
+      "headword": "letter",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A written message sent to someone, usually in an envelope or online."
+          },
+          "translations": [
+            {
+              "text": "চিঠি"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কাগজে বা ডিজিটাল মাধ্যমে কাউকে পাঠানো লিখিত বার্তা।"
+          },
+          "examples": [
+            {
+              "en": "I wrote a letter to my grandmother.",
+              "bn": "আমি আমার ঠাকুমাকে একটি চিঠি লিখেছি।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A single written symbol of an alphabet, such as A or অ."
+          },
+          "translations": [
+            {
+              "text": "অক্ষর"
+            },
+            {
+              "text": "বর্ণ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "বর্ণমালার একক চিহ্ন।"
+          },
+          "examples": [
+            {
+              "en": "Write each letter neatly.",
+              "bn": "প্রতিটি অক্ষর সুন্দর করে লিখুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-053",
+      "headword": "market",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A place where people gather to buy and sell food and goods."
+          },
+          "translations": [
+            {
+              "text": "বাজার"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যেখানে মানুষ খাবারদাবার ও নিত্যপ্রয়োজনীয় জিনিস কেনাবেচা করে।"
+          },
+          "examples": [
+            {
+              "en": "He buys fresh vegetables from the local market.",
+              "bn": "উনি স্থানীয় বাজার থেকে টাটকা সবজি কেনেন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-054",
+      "headword": "medicine",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A substance taken or used to treat or prevent illness."
+          },
+          "translations": [
+            {
+              "text": "ওষুধ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "অসুখ সারানো বা প্রতিরোধ করার জন্য ব্যবহৃত দ্রব্য।"
+          },
+          "examples": [
+            {
+              "en": "Take this medicine after eating.",
+              "bn": "খাওয়ার পর এই ওষুধটি খাবেন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-055",
+      "headword": "morning",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "The early part of the day from sunrise until noon."
+          },
+          "translations": [
+            {
+              "text": "সকাল"
+            }
+          ],
+          "explanation_bn": {
+            "text": "সূর্য ওঠা থেকে দুপুর পর্যন্ত দিনের প্রথম ভাগ।"
+          },
+          "examples": [
+            {
+              "en": "I walk in the park every morning.",
+              "bn": "আমি রোজ সকালে পার্কে হাঁটি।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-056",
+      "headword": "name",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "The word or words by which a person, place, or thing is known."
+          },
+          "translations": [
+            {
+              "text": "নাম"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো মানুষ, জায়গা বা জিনিসকে যে শব্দে ডাকা বা চেনা হয়।"
+          },
+          "examples": [
+            {
+              "en": "Please write your full name here.",
+              "bn": "দয়া করে এখানে আপনার পুরো নাম লিখুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-057",
+      "headword": "notebook",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A small book of blank or lined pages for writing notes."
+          },
+          "translations": [
+            {
+              "text": "খাতা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "নোট বা পড়াশোনার কথা লেখার জন্য সাদা বা দাগ টানা পাতার বই।"
+          },
+          "examples": [
+            {
+              "en": "Copy the answers into your notebook.",
+              "bn": "উত্তরগুলো আপনার খাতায় লিখে নিন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-058",
+      "headword": "paper",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "Thin flat sheets made from wood pulp used for writing or printing."
+          },
+          "translations": [
+            {
+              "text": "কাগজ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "লেখা বা ছাপার জন্য ব্যবহৃত পাতলা সমতল পাতা।"
+          },
+          "examples": [
+            {
+              "en": "I need a clean sheet of paper.",
+              "bn": "আমার এক পাতা পরিষ্কার কাগজ দরকার।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-059",
+      "headword": "pen",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A thin tool that uses ink for writing on paper."
+          },
+          "translations": [
+            {
+              "text": "কলম"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কালি দিয়ে কাগজে লেখার সরু উপকরণ।"
+          },
+          "examples": [
+            {
+              "en": "May I borrow your blue pen?",
+              "bn": "আমি কি একটু আপনার নীল কলমটা নিতে পারি?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-060",
+      "headword": "question",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A sentence or phrase asked in order to get information."
+          },
+          "translations": [
+            {
+              "text": "প্রশ্ন"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো কিছু জানার জন্য করা জিজ্ঞাসা।"
+          },
+          "examples": [
+            {
+              "en": "Ask a question if anything is unclear.",
+              "bn": "কিছু অস্পষ্ট থাকলে প্রশ্ন করুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-061",
+      "headword": "rain",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "Water that falls in drops from clouds in the sky."
+          },
+          "translations": [
+            {
+              "text": "বৃষ্টি"
+            }
+          ],
+          "explanation_bn": {
+            "text": "আকাশের মেঘ থেকে ফোঁটা ফোঁটা করে পড়া জল।"
+          },
+          "examples": [
+            {
+              "en": "The summer rain cooled the air.",
+              "bn": "গ্রীষ্মের বৃষ্টি বাতাসকে ঠান্ডা করে দিয়েছে।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "verb",
+          "definition_en": {
+            "text": "To fall as water drops from the sky."
+          },
+          "translations": [
+            {
+              "text": "বৃষ্টি হওয়া"
+            }
+          ],
+          "explanation_bn": {
+            "text": "মেঘ থেকে জল পড়া।"
+          },
+          "examples": [
+            {
+              "en": "It may rain later this afternoon.",
+              "bn": "আজ বিকেলের দিকে বৃষ্টি হতে পারে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-062",
+      "headword": "river",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A large natural stream of water flowing toward the sea or a lake."
+          },
+          "translations": [
+            {
+              "text": "নদী"
+            }
+          ],
+          "explanation_bn": {
+            "text": "সাগর বা হ্রদের দিকে বয়ে যাওয়া প্রাকৃতিক বড় জলধারা।"
+          },
+          "examples": [
+            {
+              "en": "The village stands beside a wide river.",
+              "bn": "গ্রামটি একটি চওড়া নদীর পাশে অবস্থিত।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-063",
+      "headword": "road",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A hard paved path built for cars, buses, and people to travel on."
+          },
+          "translations": [
+            {
+              "text": "রাস্তা"
+            },
+            {
+              "text": "সড়ক"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যানবাহন ও মানুষের চলাচলের জন্য তৈরি পথ।"
+          },
+          "examples": [
+            {
+              "en": "Look both ways before crossing the road.",
+              "bn": "রাস্তা পার হওয়ার আগে দুদিকে দেখে নিন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-064",
+      "headword": "teacher",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A person whose job is to help students learn in a school or class."
+          },
+          "translations": [
+            {
+              "text": "শিক্ষক"
+            },
+            {
+              "text": "শিক্ষিকা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যিনি বিদ্যালয়ে বা শ্রেণিতে ছাত্রছাত্রীদের পড়ান ও শেখান।"
+          },
+          "examples": [
+            {
+              "en": "Our teacher explains every lesson clearly.",
+              "bn": "আমাদের শিক্ষক প্রতিটি পাঠ খুব পরিষ্কারভাবে বুঝিয়ে দেন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-065",
+      "headword": "afraid",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Feeling fear or worry about something."
+          },
+          "translations": [
+            {
+              "text": "ভীত"
+            },
+            {
+              "text": "ভয় পাওয়া"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো কিছু নিয়ে ভয় বা শঙ্কা অনুভব করা।"
+          },
+          "examples": [
+            {
+              "en": "Do not be afraid to ask questions.",
+              "bn": "প্রশ্ন করতে ভয় পাবেন না।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-066",
+      "headword": "angry",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Feeling strong displeasure or annoyance toward someone or something."
+          },
+          "translations": [
+            {
+              "text": "রাগান্বিত"
+            },
+            {
+              "text": "রাগী"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো কারণে মনে প্রবল ক্ষোভ বা রাগ হওয়া।"
+          },
+          "examples": [
+            {
+              "en": "Why is he angry today?",
+              "bn": "আজ উনি এত রেগে আছেন কেন?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-067",
+      "headword": "bright",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Giving out or reflecting strong light, or cheerful and lively."
+          },
+          "translations": [
+            {
+              "text": "উজ্জ্বল"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যাতে প্রচুর আলো আছে বা যা দেখতে ঝকঝকে।"
+          },
+          "examples": [
+            {
+              "en": "The morning sun is very bright.",
+              "bn": "সকালের রোদ খুব উজ্জ্বল।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-068",
+      "headword": "busy",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Having a lot of work or things to do."
+          },
+          "translations": [
+            {
+              "text": "ব্যস্ত"
+            }
+          ],
+          "explanation_bn": {
+            "text": "অনেক কাজকর্ম নিয়ে সময়ে আটকে থাকা।"
+          },
+          "examples": [
+            {
+              "en": "The market is very busy in the evening.",
+              "bn": "সন্ধ্যাবেলা বাজারে খুব ভিড় ও ব্যস্ততা থাকে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-069",
+      "headword": "calm",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Quiet, peaceful, and not excited or worried."
+          },
+          "translations": [
+            {
+              "text": "শান্ত"
+            },
+            {
+              "text": "স্থির"
+            }
+          ],
+          "explanation_bn": {
+            "text": "উত্তেজনা বা অস্থিরতা ছাড়া নীরব ও স্বাভাবিক অবস্থা।"
+          },
+          "examples": [
+            {
+              "en": "Stay calm during the exam.",
+              "bn": "পরীক্ষার সময় শান্ত থাকুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-070",
+      "headword": "careful",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Paying close attention so you avoid mistakes or danger."
+          },
+          "translations": [
+            {
+              "text": "সতর্ক"
+            },
+            {
+              "text": "সাবধান"
+            }
+          ],
+          "explanation_bn": {
+            "text": "ভুল বা বিপদ এড়াতে মন দিয়ে ও সাবধানে কাজ করা।"
+          },
+          "examples": [
+            {
+              "en": "Be careful while crossing the busy road.",
+              "bn": "ব্যস্ত রাস্তা পার হওয়ার সময় সতর্ক থাকুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-071",
+      "headword": "cheap",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Costing little money compared with other similar things."
+          },
+          "translations": [
+            {
+              "text": "সস্তা"
+            },
+            {
+              "text": "কম দামি"
+            }
+          ],
+          "explanation_bn": {
+            "text": "অন্য জিনিসের তুলনায় যার দাম কম।"
+          },
+          "examples": [
+            {
+              "en": "Seasonal vegetables are cheap in winter.",
+              "bn": "শীতকালে মরসুমি সবজি বেশ সস্তা থাকে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-072",
+      "headword": "clear",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Easy to see, hear, or understand without confusion."
+          },
+          "translations": [
+            {
+              "text": "পরিষ্কার"
+            },
+            {
+              "text": "স্পষ্ট"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যা সহজে দেখা, শোনা বা বোঝা যায়।"
+          },
+          "examples": [
+            {
+              "en": "Her explanation was very clear.",
+              "bn": "ওনার ব্যাখ্যা খুব স্পষ্ট ছিল।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-073",
+      "headword": "cold",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Having a low temperature; not warm or hot."
+          },
+          "translations": [
+            {
+              "text": "ঠান্ডা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যার তাপমাত্রা কম বা শীতল।"
+          },
+          "examples": [
+            {
+              "en": "Give me a glass of cold water.",
+              "bn": "আমাকে এক গ্লাস ঠান্ডা জল দিন।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A common mild illness that makes your nose run and makes you sneeze."
+          },
+          "translations": [
+            {
+              "text": "সর্দি"
+            },
+            {
+              "text": "ঠান্ডা লাগা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "নাক দিয়ে জল পড়া ও হাঁচি হওয়া সাধারণ অসুখ।"
+          },
+          "examples": [
+            {
+              "en": "Drink warm water if you catch a cold.",
+              "bn": "সর্দি লাগলে হালকা গরম জল খান।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-074",
+      "headword": "dark",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Having little or no light."
+          },
+          "translations": [
+            {
+              "text": "অন্ধকার"
+            },
+            {
+              "text": "কালচে"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যেখানে আলো খুব কম বা একেবারেই নেই।"
+          },
+          "examples": [
+            {
+              "en": "It gets dark early in winter.",
+              "bn": "শীতকালে তাড়াতাড়ি অন্ধকার হয়ে যায়।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-075",
+      "headword": "difficult",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Hard to do, understand, or solve."
+          },
+          "translations": [
+            {
+              "text": "কঠিন"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যা করা, বোঝা বা সমাধান করা সহজ নয়।"
+          },
+          "examples": [
+            {
+              "en": "This maths question is a little difficult.",
+              "bn": "অঙ্কের এই প্রশ্নটা একটু কঠিন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-076",
+      "headword": "easy",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Simple to do or understand without much effort."
+          },
+          "translations": [
+            {
+              "text": "সহজ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "বেশি কষ্ট ছাড়াই যা করা বা বোঝা যায়।"
+          },
+          "examples": [
+            {
+              "en": "The first question was very easy.",
+              "bn": "প্রথম প্রশ্নটা খুব সহজ ছিল।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-077",
+      "headword": "empty",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Having nothing or nobody inside."
+          },
+          "translations": [
+            {
+              "text": "খালি"
+            },
+            {
+              "text": "শূন্য"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যার ভেতরে কোনো কিছু বা কেউ নেই।"
+          },
+          "examples": [
+            {
+              "en": "The water bottle is empty.",
+              "bn": "জলের বোতলটা খালি।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-078",
+      "headword": "fresh",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Newly made, picked, or clean rather than old or stale."
+          },
+          "translations": [
+            {
+              "text": "টাটকা"
+            },
+            {
+              "text": "সতেজ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যা সদ্য তৈরি বা তোলা হয়েছে, বাসি নয়।"
+          },
+          "examples": [
+            {
+              "en": "Always eat fresh fruit and vegetables.",
+              "bn": "সব সময় টাটকা ফল ও সবজি খান।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-079",
+      "headword": "full",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Holding as much as possible, with no empty space left."
+          },
+          "translations": [
+            {
+              "text": "ভর্তি"
+            },
+            {
+              "text": "পূর্ণ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যার ভেতরে আর জায়গা খালি নেই।"
+          },
+          "examples": [
+            {
+              "en": "The bus is completely full.",
+              "bn": "বাসটা পুরোপুরি ভর্তি।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-080",
+      "headword": "happy",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Feeling pleased, joyful, or satisfied."
+          },
+          "translations": [
+            {
+              "text": "খুশি"
+            },
+            {
+              "text": "আনন্দিত"
+            }
+          ],
+          "explanation_bn": {
+            "text": "মনে আনন্দ বা তৃপ্তি অনুভব করা।"
+          },
+          "examples": [
+            {
+              "en": "We are happy to see you again.",
+              "bn": "আপনাকে আবার দেখে আমরা খুব খুশি।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-081",
+      "headword": "heavy",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Weighing a lot and hard to lift or carry."
+          },
+          "translations": [
+            {
+              "text": "ভারী"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যার ওজন বেশি এবং তোলা বা বওয়া কষ্টকর।"
+          },
+          "examples": [
+            {
+              "en": "This box of books is too heavy.",
+              "bn": "বইয়ের এই বাক্সটা খুব ভারী।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-082",
+      "headword": "honest",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Always telling the truth and not cheating or stealing."
+          },
+          "translations": [
+            {
+              "text": "সৎ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যিনি সত্য কথা বলেন এবং অন্যায় বা প্রতারণা করেন না।"
+          },
+          "examples": [
+            {
+              "en": "An honest person is respected everywhere.",
+              "bn": "সৎ মানুষ সব জায়গায় সম্মান পান।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-083",
+      "headword": "hungry",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Feeling the need to eat food."
+          },
+          "translations": [
+            {
+              "text": "ক্ষুধার্ত"
+            },
+            {
+              "text": "খিদে পাওয়া"
+            }
+          ],
+          "explanation_bn": {
+            "text": "খাবার খাওয়ার ইচ্ছা বা প্রয়োজন অনুভব করা।"
+          },
+          "examples": [
+            {
+              "en": "Are you hungry after the long walk?",
+              "bn": "অনেকটা হাঁটার পর আপনার কি খিদে পেয়েছে?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-084",
+      "headword": "kind",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Caring, helpful, and gentle toward others."
+          },
+          "translations": [
+            {
+              "text": "দয়ালু"
+            },
+            {
+              "text": "সহৃদয়"
+            }
+          ],
+          "explanation_bn": {
+            "text": "অন্যের প্রতি মমতাশীল ও সাহায্যকারী মনোভাব।"
+          },
+          "examples": [
+            {
+              "en": "She is always kind to animals.",
+              "bn": "উনি সব সময় প্রাণীদের প্রতি দয়ালু।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "noun",
+          "definition_en": {
+            "text": "A type or sort of thing."
+          },
+          "translations": [
+            {
+              "text": "ধরন"
+            },
+            {
+              "text": "রকম"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো জিনিসের প্রকারভেদ বা শ্রেণি।"
+          },
+          "examples": [
+            {
+              "en": "What kind of books do you like?",
+              "bn": "আপনি কী ধরনের বই পছন্দ করেন?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-085",
+      "headword": "loud",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Making a lot of noise or easy to hear from far away."
+          },
+          "translations": [
+            {
+              "text": "জোরে"
+            },
+            {
+              "text": "উচ্চস্বরে"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যার শব্দ খুব বেশি বা দূর থেকেও শোনা যায়।"
+          },
+          "examples": [
+            {
+              "en": "Please avoid loud noise near the hospital.",
+              "bn": "হাসপাতালের কাছে দয়া করে উচ্চস্বরে শব্দ করবেন না।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-086",
+      "headword": "quiet",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Making very little or no noise."
+          },
+          "translations": [
+            {
+              "text": "নীরব"
+            },
+            {
+              "text": "চুপচাপ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "যেখানে শব্দ খুব কম বা নেই।"
+          },
+          "examples": [
+            {
+              "en": "Keep quiet inside the library.",
+              "bn": "গ্রন্থাগারের ভেতরে চুপচাপ থাকুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-087",
+      "headword": "ready",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Prepared and able to start or be used right away."
+          },
+          "translations": [
+            {
+              "text": "প্রস্তুত"
+            },
+            {
+              "text": "তৈরি"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কাজ শুরু করার বা ব্যবহারের জন্য পুরোপুরি তৈরি।"
+          },
+          "examples": [
+            {
+              "en": "Are you ready for school?",
+              "bn": "আপনি কি স্কুলের জন্য প্রস্তুত?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-088",
+      "headword": "warm",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Pleasantly hot, or friendly and welcoming."
+          },
+          "translations": [
+            {
+              "text": "উষ্ণ"
+            },
+            {
+              "text": "হালকা গরম"
+            }
+          ],
+          "explanation_bn": {
+            "text": "আরামদায়ক গরম বা আন্তরিক ভাব।"
+          },
+          "examples": [
+            {
+              "en": "Drink a cup of warm water in the morning.",
+              "bn": "সকালে এক কাপ হালকা গরম জল খান।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-089",
+      "headword": "after",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "preposition",
+          "definition_en": {
+            "text": "Later in time than something, or following behind."
+          },
+          "translations": [
+            {
+              "text": "পরে"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো ঘটনা বা সময়ের পরবর্তী অবস্থায়।"
+          },
+          "examples": [
+            {
+              "en": "Wash your hands after eating.",
+              "bn": "খাওয়ার পরে হাত ধুয়ে নিন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-090",
+      "headword": "already",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adverb",
+          "definition_en": {
+            "text": "Before now or earlier than expected."
+          },
+          "translations": [
+            {
+              "text": "ইতিমধ্যেই"
+            },
+            {
+              "text": "আগেই"
+            }
+          ],
+          "explanation_bn": {
+            "text": "বর্তমান সময়ের আগেই বা প্রত্যাশার আগে ঘটে যাওয়া।"
+          },
+          "examples": [
+            {
+              "en": "I have already finished my work.",
+              "bn": "আমি ইতিমধ্যেই আমার কাজ শেষ করেছি।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-091",
+      "headword": "always",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adverb",
+          "definition_en": {
+            "text": "At all times; on every occasion."
+          },
+          "translations": [
+            {
+              "text": "সব সময়"
+            },
+            {
+              "text": "সর্বদা"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো ব্যতিক্রম ছাড়াই প্রতিটি ক্ষেত্রে।"
+          },
+          "examples": [
+            {
+              "en": "Always speak politely to everyone.",
+              "bn": "সবার সঙ্গে সব সময় ভদ্রভাবে কথা বলুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-092",
+      "headword": "because",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "conjunction",
+          "definition_en": {
+            "text": "For the reason that."
+          },
+          "translations": [
+            {
+              "text": "কারণ"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো ঘটনার পেছনের হেতু বা যুক্তি বোঝাতে ব্যবহৃত।"
+          },
+          "examples": [
+            {
+              "en": "Carry an umbrella because it may rain.",
+              "bn": "ছাতা সঙ্গে নিন কারণ বৃষ্টি হতে পারে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-093",
+      "headword": "before",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "preposition",
+          "definition_en": {
+            "text": "Earlier in time than something, or in front of."
+          },
+          "translations": [
+            {
+              "text": "আগে"
+            },
+            {
+              "text": "পূর্বে"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো সময়ের বা ঘটনার পূর্ববর্তী অবস্থায়।"
+          },
+          "examples": [
+            {
+              "en": "Reach the station before ten.",
+              "bn": "দশটার আগে স্টেশনে পৌঁছে যান।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-094",
+      "headword": "early",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adverb",
+          "definition_en": {
+            "text": "Near the beginning of a period, or before the usual time."
+          },
+          "translations": [
+            {
+              "text": "তাড়াতাড়ি"
+            },
+            {
+              "text": "সময়ের আগে"
+            }
+          ],
+          "explanation_bn": {
+            "text": "নির্ধারিত সময়ের আগেই বা দিনের শুরুতে।"
+          },
+          "examples": [
+            {
+              "en": "Wake up early in the morning.",
+              "bn": "সকালে তাড়াতাড়ি ঘুম থেকে উঠুন।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Happening near the start of a day, year, or event."
+          },
+          "translations": [
+            {
+              "text": "ভোরের"
+            },
+            {
+              "text": "প্রাথমিক"
+            }
+          ],
+          "explanation_bn": {
+            "text": "শুরুর দিকের সময় সংক্রান্ত।"
+          },
+          "examples": [
+            {
+              "en": "We caught the early train.",
+              "bn": "আমরা ভোরের ট্রেন ধরেছিলাম।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-095",
+      "headword": "here",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adverb",
+          "definition_en": {
+            "text": "In or to this place where you are now."
+          },
+          "translations": [
+            {
+              "text": "এখানে"
+            }
+          ],
+          "explanation_bn": {
+            "text": "বক্তা যে জায়গায় আছেন সেই স্থান বোঝাতে।"
+          },
+          "examples": [
+            {
+              "en": "Please sit here for a moment.",
+              "bn": "দয়া করে একটু এখানে বসুন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-096",
+      "headword": "late",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adverb",
+          "definition_en": {
+            "text": "After the expected or usual time."
+          },
+          "translations": [
+            {
+              "text": "দেরিতে"
+            }
+          ],
+          "explanation_bn": {
+            "text": "নির্ধারিত সময়ের পরে।"
+          },
+          "examples": [
+            {
+              "en": "The train arrived ten minutes late.",
+              "bn": "ট্রেনটা দশ মিনিট দেরিতে এসেছে।"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "pos": "adjective",
+          "definition_en": {
+            "text": "Arriving or happening after the right time, or near the end of a period."
+          },
+          "translations": [
+            {
+              "text": "দেরি হওয়া"
+            },
+            {
+              "text": "শেষ দিকের"
+            }
+          ],
+          "explanation_bn": {
+            "text": "নির্ধারিত সময়ের পরে আসা বা শেষের দিকের।"
+          },
+          "examples": [
+            {
+              "en": "I am sorry for being late.",
+              "bn": "দেরি হওয়ার জন্য আমি দুঃখিত।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-097",
+      "headword": "never",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adverb",
+          "definition_en": {
+            "text": "Not at any time; not even once."
+          },
+          "translations": [
+            {
+              "text": "কখনোই না"
+            }
+          ],
+          "explanation_bn": {
+            "text": "কোনো সময়েই নয় এমন অবস্থা।"
+          },
+          "examples": [
+            {
+              "en": "Never copy text from copyrighted books.",
+              "bn": "কপিরাইটযুক্ত বই থেকে কখনোই লেখা নকল করবেন না।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-098",
+      "headword": "often",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adverb",
+          "definition_en": {
+            "text": "Many times or frequently."
+          },
+          "translations": [
+            {
+              "text": "প্রায়ই"
+            }
+          ],
+          "explanation_bn": {
+            "text": "অল্প বিরতিতে বারবার ঘটা।"
+          },
+          "examples": [
+            {
+              "en": "We often visit our grandparents.",
+              "bn": "আমরা প্রায়ই ঠাকুরদা-ঠাকুমার বাড়ি যাই।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-099",
+      "headword": "sometimes",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adverb",
+          "definition_en": {
+            "text": "On some occasions, but not always."
+          },
+          "translations": [
+            {
+              "text": "মাঝে মাঝে"
+            }
+          ],
+          "explanation_bn": {
+            "text": "সব সময় নয়, তবে কোনো কোনো সময়।"
+          },
+          "examples": [
+            {
+              "en": "Sometimes I study in the garden.",
+              "bn": "মাঝে মাঝে আমি বাগানে বসে পড়ি।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep100-100",
+      "headword": "together",
+      "status": "draft",
+      "rights_default": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-3",
+        "contributor_permission": true
+      },
+      "senses": [
+        {
+          "key": "s1",
+          "pos": "adverb",
+          "definition_en": {
+            "text": "With each other, or at the same time."
+          },
+          "translations": [
+            {
+              "text": "একসঙ্গে"
+            }
+          ],
+          "explanation_bn": {
+            "text": "একজন আরেকজনের সঙ্গে মিলে বা একই সময়ে।"
+          },
+          "examples": [
+            {
+              "en": "Let us practise English together.",
+              "bn": "চলুন আমরা একসঙ্গে ইংরেজি অভ্যাস করি।"
             }
           ]
         }
