@@ -1,0 +1,112 @@
+{
+  "s1": {
+    "definition_en": {
+      "text": "The clear liquid that falls as rain and fills rivers, lakes, and taps.",
+      "rights": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-1",
+        "contributor_permission": true
+      }
+    },
+    "translations": [
+      {
+        "text": "জল",
+        "rights": {
+          "class": "original",
+          "author_id": "afrajul-ai",
+          "authoring_method": "independent",
+          "origin": "ai_assisted",
+          "ai_model": "gemini",
+          "prompt_id": "ep100-draft-batch-1",
+          "contributor_permission": true
+        }
+      }
+    ],
+    "explanation_bn": {
+      "text": "বৃষ্টি হয়ে পড়া এবং নদী বা কল থেকে পাওয়া স্বচ্ছ তরল।",
+      "rights": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-1",
+        "contributor_permission": true
+      }
+    },
+    "examples": [
+      {
+        "en": "Please drink clean water.",
+        "bn": "দয়া করে পরিষ্কার জল খান।",
+        "rights": {
+          "class": "original",
+          "author_id": "afrajul-ai",
+          "authoring_method": "independent",
+          "origin": "ai_assisted",
+          "ai_model": "gemini",
+          "prompt_id": "ep100-draft-batch-1",
+          "contributor_permission": true
+        }
+      }
+    ]
+  },
+  "s2": {
+    "definition_en": {
+      "text": "To pour water onto plants or soil so they grow.",
+      "rights": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-1",
+        "contributor_permission": true
+      }
+    },
+    "translations": [
+      {
+        "text": "জল দেওয়া",
+        "rights": {
+          "class": "original",
+          "author_id": "afrajul-ai",
+          "authoring_method": "independent",
+          "origin": "ai_assisted",
+          "ai_model": "gemini",
+          "prompt_id": "ep100-draft-batch-1",
+          "contributor_permission": true
+        }
+      }
+    ],
+    "explanation_bn": {
+      "text": "গাছ বা মাটিতে জল ঢালা।",
+      "rights": {
+        "class": "original",
+        "author_id": "afrajul-ai",
+        "authoring_method": "independent",
+        "origin": "ai_assisted",
+        "ai_model": "gemini",
+        "prompt_id": "ep100-draft-batch-1",
+        "contributor_permission": true
+      }
+    },
+    "examples": [
+      {
+        "en": "I water the garden every morning.",
+        "bn": "আমি রোজ সকালে বাগানে জল দিই।",
+        "rights": {
+          "class": "original",
+          "author_id": "afrajul-ai",
+          "authoring_method": "independent",
+          "origin": "ai_assisted",
+          "ai_model": "gemini",
+          "prompt_id": "ep100-draft-batch-1",
+          "contributor_permission": true
+        }
+      }
+    ]
+  }
+        }
